@@ -4,7 +4,7 @@ Four UI/UX design competitions completed during CMU's 05-391 Designing Human-Cen
 
 ## Overview
 
-These projects were built in Processing (Java-based creative coding environment). The goal of each bakeoff was to create the fastest, most accurate interaction design possible within specific parameters. I did well grade-wise on all four, and my final bakeoff (Zoom + Pan) came remarkably close to first place in the class competition.
+These projects were built in Processing (Java-based creative coding environment). The goal of each bakeoff was to create the fastest, most accurate interaction design possible within specific parameters. I did well grade-wise on all four, and my final bakeoff came remarkably close (0.01 seconds) to first place in the class competition.
 
 ## Bakeoff 1: Pointing
 
